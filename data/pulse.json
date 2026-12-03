@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-02T04:00:00Z",
+  "generated_at": "2026-12-03T04:00:00Z",
   "projects": [
     {
       "id": "mailtools",
       "status": "current",
-      "observed_at": "2026-12-02T03:00:00Z",
+      "observed_at": "2026-12-03T03:00:00Z",
       "updated": "2026-11-29",
       "last_merge": "2026-11-29",
       "checks": "passing",
@@ -16,7 +16,6 @@
         0,
         0,
         0,
-        0,
         4,
         10,
         4,
@@ -41,16 +40,17 @@
         0,
         0,
         3,
+        0,
         0,
         0
       ],
-      "window_start": "2026-11-02",
-      "window_end": "2026-12-01"
+      "window_start": "2026-11-03",
+      "window_end": "2026-12-02"
     },
     {
       "id": "viewarr",
       "status": "current",
-      "observed_at": "2026-12-02T03:00:00Z",
+      "observed_at": "2026-12-03T03:00:00Z",
       "updated": "2026-11-16",
       "last_merge": null,
       "checks": "not_recorded",
@@ -89,13 +89,13 @@
         0,
         0
       ],
-      "window_start": "2026-11-02",
-      "window_end": "2026-12-01"
+      "window_start": "2026-11-03",
+      "window_end": "2026-12-02"
     },
     {
       "id": "dankcity",
       "status": "current",
-      "observed_at": "2026-12-02T03:00:00Z",
+      "observed_at": "2026-12-03T03:00:00Z",
       "updated": "2026-11-15",
       "last_merge": "2026-11-15",
       "checks": "passing",
@@ -103,7 +103,6 @@
       "activity_complete": true,
       "merged_prs_30d": 7,
       "daily_merges": [
-        0,
         0,
         0,
         0,
@@ -132,15 +131,16 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "window_start": "2026-11-02",
-      "window_end": "2026-12-01"
+      "window_start": "2026-11-03",
+      "window_end": "2026-12-02"
     }
   ],
   "infrastructure": {
-    "status": "unavailable",
-    "observed_at": "2026-12-01T04:00:00Z",
+    "status": "current",
+    "observed_at": "2026-12-03T04:00:00Z",
     "containers_running": 55,
     "containers_total": 60
   },
