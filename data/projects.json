@@ -4,15 +4,14 @@
     {
       "id": "mailtools",
       "status": "current",
-      "observed_at": "2026-12-24T03:00:00Z",
-      "updated": "2026-11-29",
-      "last_merge": "2026-11-29",
+      "observed_at": "2026-12-25T03:00:00Z",
+      "updated": "2026-12-25",
+      "last_merge": "2026-12-25",
       "checks": "passing",
-      "checks_date": "2026-11-29",
+      "checks_date": "2026-12-25",
       "activity_complete": true,
       "merged_prs_30d": 3,
       "daily_merges": [
-        0,
         0,
         0,
         0,
@@ -41,15 +40,16 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "window_start": "2026-11-24",
-      "window_end": "2026-12-23"
+      "window_start": "2026-11-25",
+      "window_end": "2026-12-24"
     },
     {
       "id": "viewarr",
       "status": "current",
-      "observed_at": "2026-12-24T03:00:00Z",
+      "observed_at": "2026-12-25T03:00:00Z",
       "updated": "2026-11-16",
       "last_merge": null,
       "checks": "not_recorded",
@@ -88,13 +88,13 @@
         0,
         0
       ],
-      "window_start": "2026-11-24",
-      "window_end": "2026-12-23"
+      "window_start": "2026-11-25",
+      "window_end": "2026-12-24"
     },
     {
       "id": "dankcity",
       "status": "current",
-      "observed_at": "2026-12-24T03:00:00Z",
+      "observed_at": "2026-12-25T03:00:00Z",
       "updated": "2026-11-15",
       "last_merge": "2026-11-15",
       "checks": "passing",
@@ -133,8 +133,8 @@
         0,
         0
       ],
-      "window_start": "2026-11-24",
-      "window_end": "2026-12-23"
+      "window_start": "2026-11-25",
+      "window_end": "2026-12-24"
     }
   ]
 }
