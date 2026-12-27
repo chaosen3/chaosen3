@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-26T04:00:00Z",
+  "generated_at": "2026-12-27T04:00:00Z",
   "projects": [
     {
       "id": "mailtools",
       "status": "current",
-      "observed_at": "2026-12-26T03:00:00Z",
+      "observed_at": "2026-12-27T03:00:00Z",
       "updated": "2026-12-25",
       "last_merge": "2026-12-25",
       "checks": "passing",
@@ -13,7 +13,6 @@
       "activity_complete": true,
       "merged_prs_30d": 4,
       "daily_merges": [
-        0,
         0,
         0,
         3,
@@ -42,15 +41,16 @@
         0,
         0,
         0,
-        1
+        1,
+        0
       ],
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-25"
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-26"
     },
     {
       "id": "viewarr",
       "status": "current",
-      "observed_at": "2026-12-26T03:00:00Z",
+      "observed_at": "2026-12-27T03:00:00Z",
       "updated": "2026-11-16",
       "last_merge": null,
       "checks": "not_recorded",
@@ -89,13 +89,13 @@
         0,
         0
       ],
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-25"
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-26"
     },
     {
       "id": "dankcity",
       "status": "current",
-      "observed_at": "2026-12-26T03:00:00Z",
+      "observed_at": "2026-12-27T03:00:00Z",
       "updated": "2026-11-15",
       "last_merge": "2026-11-15",
       "checks": "passing",
@@ -134,14 +134,14 @@
         0,
         0
       ],
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-25"
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-26"
     }
   ],
   "infrastructure": {
     "status": "current",
-    "observed_at": "2026-12-26T04:00:00Z",
-    "containers_running": 54,
+    "observed_at": "2026-12-27T04:00:00Z",
+    "containers_running": 53,
     "containers_total": 61
   },
   "automation": {
