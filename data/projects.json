@@ -4,7 +4,7 @@
     {
       "id": "mailtools",
       "status": "current",
-      "observed_at": "2026-12-31T03:00:00Z",
+      "observed_at": "2027-01-01T03:00:00Z",
       "updated": "2026-12-25",
       "last_merge": "2026-12-25",
       "checks": "passing",
@@ -35,21 +35,21 @@
         0,
         0,
         0,
-        0,
         1,
+        0,
         0,
         0,
         0,
         0,
         0
       ],
-      "window_start": "2026-12-01",
-      "window_end": "2026-12-30"
+      "window_start": "2026-12-02",
+      "window_end": "2026-12-31"
     },
     {
       "id": "viewarr",
       "status": "current",
-      "observed_at": "2026-12-31T03:00:00Z",
+      "observed_at": "2027-01-01T03:00:00Z",
       "updated": "2026-11-16",
       "last_merge": null,
       "checks": "not_recorded",
@@ -88,13 +88,13 @@
         0,
         0
       ],
-      "window_start": "2026-12-01",
-      "window_end": "2026-12-30"
+      "window_start": "2026-12-02",
+      "window_end": "2026-12-31"
     },
     {
       "id": "dankcity",
       "status": "current",
-      "observed_at": "2026-12-31T03:00:00Z",
+      "observed_at": "2027-01-01T03:00:00Z",
       "updated": "2026-11-15",
       "last_merge": "2026-11-15",
       "checks": "passing",
@@ -133,8 +133,8 @@
         0,
         0
       ],
-      "window_start": "2026-12-01",
-      "window_end": "2026-12-30"
+      "window_start": "2026-12-02",
+      "window_end": "2026-12-31"
     }
   ]
 }
